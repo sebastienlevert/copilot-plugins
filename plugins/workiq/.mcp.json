@@ -1,6 +1,6 @@
 {
   "mcpServers": {
-    "workiq": {
+    "WorkIQ": {
       "command": "npx",
       "args": [
         "-y",
